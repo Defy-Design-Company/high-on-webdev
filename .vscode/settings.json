@@ -1,3 +1,44 @@
 {
-    "typescript.tsdk": "node_modules\\typescript\\lib"
+    "typescript.tsdk": "node_modules\\typescript\\lib",
+    "chat.agentFilesLocations": {
+        "agents/plan/jira-planner": true,
+        "agents/plan/spec-writer": true,
+        "agents/design": true,
+        "agents/code": true,
+        "agents/code/branch-creation": true,
+        "agents/code/implementation": true,
+        "agents/code/test-case-validator": true,
+        "agents/code/pre-commit-check": true,
+        "agents/code/code-orchestrator": true,
+        "agents/code/pr-creator": true,
+        "agents/quality": true,
+        "agents/quality/pr-review": true,
+        "agents/deliver": true,
+        "agents/operate": true
+    },
+    "chat.instructionsFilesLocations": {
+        "instructions/global": true,
+        "instructions/plan": true,
+        "instructions/design": true,
+        "instructions/code": true,
+        "instructions/quality": true,
+        "instructions/deliver": true,
+        "instructions/operate": true
+    },
+    "chat.promptFilesLocations": {
+        "prompts/plan": true,
+        "prompts/design": true,
+        "prompts/code": true,
+        "prompts/quality": true,
+        "prompts/deliver": true,
+        "prompts/operate": true
+    },
+    "chat.agentSkillsLocations": {
+        "skills/plan": true,
+        "skills/design": true,
+        "skills/code": true,
+        "skills/quality": true,
+        "skills/deliver": true,
+        "skills/operate": true
+    }
 }
