@@ -1,14 +1,19 @@
-"use client";
-
-import { Inter } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 import { FaWhatsapp } from "react-icons/fa";
 
-const inter = Inter({ subsets: ["latin"] });
+const archivo = Archivo({
+    subsets: ["latin"],
+    variable: "--font-archivo",
+});
 
-const metadataObj = {
-    title: "High On Fitness Studio",
-    description: "Step into a realm where strength meets style",
+export const metadata = {
+    title: {
+        default: "High On Fitness Studio",
+        template: "%s | High On Fitness Studio",
+    },
+    description:
+        "Strength, conditioning and recovery on Rajiv Gandhi Salai in Chennai.",
 };
 
 export default function RootLayout({
@@ -23,11 +28,8 @@ export default function RootLayout({
     )}`;
 
     return (
-        <html lang="en" className="scroll-smooth">
+        <html lang="en" className={`scroll-smooth ${archivo.variable}`}>
             <head>
-                <title>{metadataObj.title}</title>
-                <meta name="description" content={metadataObj.description} />
-
                 <meta
                     name="keywords"
                     content="Best gym in Sholinganallur, Top fitness studio in OMR Chennai, Personal training in Sholinganallur, Fitness studio, Gym, Workout, Strength training, Weight loss, HIIT, Chennai gym"
@@ -54,7 +56,7 @@ export default function RootLayout({
                 <meta name="geo.region" content="IN-TN" />
                 <meta name="geo.placename" content="Sholinganallur, Chennai" />
             </head>
-            <body className={inter.className}>
+            <body>
                 {children}
 
                 <a
